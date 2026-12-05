@@ -41,9 +41,9 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
 .brand .t{border-left:1px solid rgb(255 255 255/.4);padding-left:14px;line-height:1.25}
 .brand b{display:block;font-family:"Noto Serif SC",serif;font-size:18px;letter-spacing:.06em}
 .brand small{display:block;font-size:12px;opacity:.8}
-.links{display:flex;gap:2px;flex-wrap:wrap}
+.links{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
 .links a{text-decoration:none;padding:10px 12px;font-size:15px}.links a:hover{text-decoration:underline;text-underline-offset:6px}
-.dd{position:relative}.dd .car{font-size:11px;opacity:.8}
+.dd{position:relative;display:flex;align-items:center}.dd .ddt{display:block}.dd .car{font-size:11px;opacity:.8}
 .dd .sub{position:absolute;left:0;top:100%;min-width:180px;background:#fff;box-shadow:0 12px 30px rgb(0 0 0/.18);padding:6px 0;display:none;z-index:20}
 .dd:hover .sub,.dd:focus-within .sub{display:block}
 .dd .sub a{display:block;color:var(--ink);padding:10px 18px;white-space:nowrap}.dd .sub a:hover{background:var(--soft);color:var(--navy);text-decoration:none}
@@ -139,8 +139,6 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
   <div class="wrap">
     <div class="lead-in"><span lang="zh">理事会</span><span lang="nl">BESTUUR</span><span lang="en">BOARD</span></div>
     <h2><span lang="zh">首届理事会</span><span lang="nl">Het eerste bestuur</span><span lang="en">The first board</span></h2>
-    <p style="max-width:40em;color:var(--mute);margin:12px 0 0"><span lang="zh">首届理事会由三位创始人组成。对外代表同乡会须由两位理事共同签署。</span><span lang="nl">Het eerste bestuur bestaat uit de drie oprichters. De stichting wordt vertegenwoordigd door twee gezamenlijk handelende bestuurders.</span><span lang="en">The first board consists of the three founders. The foundation is represented by two board members acting jointly.</span></p>
-    <div class="people" id="people"></div>
   </div>
 </section>
 
@@ -413,12 +411,6 @@ const work=[
 const cn=["壹","贰","叁","肆","伍"];
 document.getElementById('work-grid').innerHTML=work.map((w,i)=>`<article><div class="no">${cn[i]}</div><h3><span lang="zh">${w.zh[0]}</span><span lang="nl">${w.nl[0]}</span><span lang="en">${E(w.nl[0])}</span></h3><p><span lang="zh">${w.zh[1]}</span><span lang="nl">${w.nl[1]}</span><span lang="en">${E(w.nl[1])}</span></p></article>`).join('');
 
-const people=[
- {zh:"涂海燕",nl:"Haiyan Tu",rz:"会长",rn:"Voorzitter",c:"涂"},
- {zh:"陈博",nl:"Bo Chen",rz:"副会长",rn:"Vicevoorzitter",c:"陈"},
- {zh:"王俊芳",nl:"Junfang Wang",rz:"副会长兼财务长",rn:"Vicevoorzitter en penningmeester",c:"王"}
-];
-document.getElementById('people').innerHTML=people.map(p=>`<div class="person"><div class="avatar" aria-hidden="true">${p.c}</div><div><h3><span lang="zh">${p.zh}</span><span lang="nl">${p.nl}</span><span lang="en">${E(p.nl)}</span></h3><p class="role"><span lang="zh">${p.rz}</span><span lang="nl">${p.rn}</span><span lang="en">${E(p.rn)}</span></p></div></div>`).join('');
 
 const cats={all:["全部","Alles"],culture:["文化与社区","Cultuur & gemeenschap"],trade:["经贸与家乡合作","Handel & Henan"],sport:["体育联谊","Sport"]};
 const news=[
