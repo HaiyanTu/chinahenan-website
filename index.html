@@ -76,17 +76,17 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
 .hero{position:relative;background:var(--navy2)}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;min-height:clamp(380px,70vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;min-height:clamp(420px,76vh,780px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;
  background:radial-gradient(80% 90% at 75% 30%,#b5262d 0%,var(--navy) 45%,var(--navy2) 100%)}
-.slide .bgblur{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(22px) brightness(.55) saturate(1.1)}
-.slide .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(45 8 10/0) 35%,rgb(45 8 10/.8))}
+.slide .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(45 8 10/0) 72%,rgb(45 8 10/.72))}
 .slide .wm{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(560px,60vw);opacity:.07;border-radius:50%;filter:grayscale(1) brightness(3)}
-.cap{position:relative;z-index:1;width:100%;max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
-.cap h2{color:#fff;font-size:clamp(30px,4.6vw,56px);font-family:"Noto Serif SC","Playfair Display",serif;font-weight:900;letter-spacing:.03em}
+.cap{position:relative;z-index:1;width:100%;max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 40px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.cap h2{color:#fff;font-size:clamp(20px,2.4vw,30px);text-shadow:0 2px 10px rgb(0 0 0/.55);font-family:"Noto Serif SC","Playfair Display",serif;font-weight:900;letter-spacing:.03em}
 .cap .sub{font-family:"Noto Serif SC",serif;font-size:clamp(17px,1.8vw,22px);color:#f3d27a;margin:10px 0 0}
-.cap .when{color:#fff;font-size:15px;line-height:1.6;text-align:right;opacity:.92;margin-bottom:12px}
-.cap .when b{display:block;font-size:17px}
+.capbtn{margin-top:10px;min-height:38px;padding:0 16px;font-size:14px}
+.cap .when{color:#fff;text-shadow:0 1px 6px rgb(0 0 0/.6);font-size:13px;line-height:1.6;text-align:right;opacity:.92;margin-bottom:12px}
+.cap .when b{display:block;font-size:15px}
 .dots{position:absolute;z-index:2;left:0;right:0;bottom:22px;display:flex;justify-content:center;gap:10px}
 .dots button{width:12px;height:12px;border-radius:50%;border:1px solid #fff;background:transparent;padding:0;cursor:pointer}
 .dots button[aria-current=true]{background:#fff}
@@ -508,14 +508,14 @@ document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;i
 
 /* 首页轮播：photo 填入图片文件名（如 "photos/baizu.jpg"）即显示照片 */
 const slides=[
- {photo:"photos/chunjie-2026.jpg",pos:"50% 95%",zt:"春暖侨心聚乡情",zs:"2026 马年春节联谊会，荷兰侨界、文化艺术界嘉宾与河南乡亲欢聚阿姆斯特丹",nt:"Chinees Nieuwjaar 2026",ns:"Gasten en mensen uit Henan vierden samen het Jaar van het Paard",zd:"2026年2月",nd:"februari 2026",zp:"阿姆斯特丹",np:"Amsterdam",u:news.find(n=>n.d==="2026-02-22").u},
- {photo:"photos/hero-calligraphy.jpg",pos:"50% 30%",zt:"春节中国文化日",zs:"与阿姆斯特丹中文学校共同主办，书法、剪纸、演出，与中外朋友同乐",nt:"Chinese cultuurdag",ns:"Nieuwjaarsviering met de Chinese school in Amsterdam: kalligrafie, knippen en optredens",zd:"2025年1月",nd:"januari 2025",zp:"阿姆斯特丹",np:"Amsterdam",u:news.find(n=>n.d==="2025-01-26").u},
- {photo:"photos/hero-pingpong.jpg",pos:"50% 45%",zt:"以球会友 · 中欧同乐",zs:"主办“仰韶熊猫杯2024中欧乒乓球邀请友谊赛”，59名来自荷兰、德国、比利时的选手参赛",nt:"Yangshao Panda Cup 2024",ns:"Tafeltennistoernooi China–Europa met 59 spelers uit Nederland, Duitsland en België",zd:"2024年11月",nd:"november 2024",zp:"荷兰 蒂尔堡",np:"Tilburg",u:news.find(n=>n.d==="2024-11-24").u},
- {photo:"photos/hero-shibo.jpg",pos:"30% 35%",zt:"寻根中原 · 共谋发展",zs:"率团出席黄帝故里拜祖大典，并在第23届中国（漯河）食品博览会推介会上发言",nt:"Terug naar de wortels",ns:"Delegatie naar de Huangdi-ceremonie en toespraak op de Voedselbeurs in Luohe",zd:"2026年4月",nd:"april 2026",zp:"河南 新郑 · 漯河",np:"Xinzheng & Luohe, Henan",u:news.find(n=>n.d==="2026-04-19").u},
- {photo:"photos/hero-palv.jpg",pos:"50% 60%",zt:"情系家乡 · 牵线搭桥",zs:"陪同郑州航空港区考察团走访荷兰飞行汽车企业 PAL-V",nt:"Bruggen bouwen",ns:"Met een delegatie uit Zhengzhou op bezoek bij PAL-V",zd:"2024年6月",nd:"juni 2024",zp:"荷兰",np:"Nederland",u:news.find(n=>n.d==="2024-06-22").u}
+ {photo:"photos/chunjie-2026.jpg",pos:"50% 50%",zt:"春暖侨心聚乡情",zs:"2026 马年春节联谊会，荷兰侨界、文化艺术界嘉宾与河南乡亲欢聚阿姆斯特丹",nt:"Chinees Nieuwjaar 2026",ns:"Gasten en mensen uit Henan vierden samen het Jaar van het Paard",zd:"2026年2月",nd:"februari 2026",zp:"阿姆斯特丹",np:"Amsterdam",u:news.find(n=>n.d==="2026-02-22").u},
+ {photo:"photos/hero-calligraphy.jpg",pos:"50% 35%",zt:"春节中国文化日",zs:"与阿姆斯特丹中文学校共同主办，书法、剪纸、演出，与中外朋友同乐",nt:"Chinese cultuurdag",ns:"Nieuwjaarsviering met de Chinese school in Amsterdam: kalligrafie, knippen en optredens",zd:"2025年1月",nd:"januari 2025",zp:"阿姆斯特丹",np:"Amsterdam",u:news.find(n=>n.d==="2025-01-26").u},
+ {photo:"photos/hero-pingpong.jpg",pos:"50% 50%",zt:"以球会友 · 中欧同乐",zs:"主办“仰韶熊猫杯2024中欧乒乓球邀请友谊赛”，59名来自荷兰、德国、比利时的选手参赛",nt:"Yangshao Panda Cup 2024",ns:"Tafeltennistoernooi China–Europa met 59 spelers uit Nederland, Duitsland en België",zd:"2024年11月",nd:"november 2024",zp:"荷兰 蒂尔堡",np:"Tilburg",u:news.find(n=>n.d==="2024-11-24").u},
+ {photo:"photos/hero-shibo.jpg",pos:"35% 40%",zt:"寻根中原 · 共谋发展",zs:"率团出席黄帝故里拜祖大典，并在第23届中国（漯河）食品博览会推介会上发言",nt:"Terug naar de wortels",ns:"Delegatie naar de Huangdi-ceremonie en toespraak op de Voedselbeurs in Luohe",zd:"2026年4月",nd:"april 2026",zp:"河南 新郑 · 漯河",np:"Xinzheng & Luohe, Henan",u:news.find(n=>n.d==="2026-04-19").u},
+ {photo:"photos/hero-palv.jpg",pos:"50% 70%",zt:"情系家乡 · 牵线搭桥",zs:"陪同郑州航空港区考察团走访荷兰飞行汽车企业 PAL-V",nt:"Bruggen bouwen",ns:"Met een delegatie uit Zhengzhou op bezoek bij PAL-V",zd:"2024年6月",nd:"juni 2024",zp:"荷兰",np:"Nederland",u:news.find(n=>n.d==="2024-06-22").u}
 ];
 const sEl=document.getElementById('slides'),dEl=document.getElementById('dots');
-sEl.innerHTML=slides.map((s,i)=>`<article class="slide" aria-label="${i+1}/${slides.length}">${s.photo?`<div class="bgblur" style="background-image:url(${s.photo})"></div><img class="photo" src="${s.photo}" alt="">`:`<img class="wm" src="logo.png" alt="">`}<div class="cap"><div><h2><span lang="zh">${s.zt}</span><span lang="nl">${s.nt}</span><span lang="en">${E(s.nt)}</span></h2>${s.u?`<a class="btn r" style="margin-top:22px" href="${s.u}" target="_blank" rel="noopener"><span lang="zh">阅读报道</span><span lang="nl">Lees meer</span><span lang="en">Read more</span> ↗</a>`:`<a class="btn r" style="margin-top:22px" href="#news"><span lang="zh">看活动动态</span><span lang="nl">Bekijk activiteiten</span><span lang="en">See our activities</span> →</a>`}</div><div class="when"><b><span lang="zh">${s.zd}</span><span lang="nl">${s.nd}</span><span lang="en">${E(s.nd)}</span></b><span lang="zh">${s.zp}</span><span lang="nl">${s.np}</span><span lang="en">${E(s.np)}</span></div></div></article>`).join('');
+sEl.innerHTML=slides.map((s,i)=>`<article class="slide" aria-label="${i+1}/${slides.length}">${s.photo?`<img class="photo" src="${s.photo}" alt="" style="object-position:${s.pos||'50% 50%'}">`:`<img class="wm" src="logo.png" alt="">`}<div class="cap"><div><h2><span lang="zh">${s.zt}</span><span lang="nl">${s.nt}</span><span lang="en">${E(s.nt)}</span></h2>${s.u?`<a class="btn r capbtn" href="${s.u}" target="_blank" rel="noopener"><span lang="zh">阅读报道</span><span lang="nl">Lees meer</span><span lang="en">Read more</span> ↗</a>`:`<a class="btn r capbtn" href="#news"><span lang="zh">看活动动态</span><span lang="nl">Bekijk activiteiten</span><span lang="en">See our activities</span> →</a>`}</div><div class="when"><b><span lang="zh">${s.zd}</span><span lang="nl">${s.nd}</span><span lang="en">${E(s.nd)}</span></b><span lang="zh">${s.zp}</span><span lang="nl">${s.np}</span><span lang="en">${E(s.np)}</span></div></div></article>`).join('');
 dEl.innerHTML=slides.map((_,i)=>`<button type="button" aria-label="第${i+1}张" data-i="${i}"></button>`).join('');
 let idx=0;const reduceM=matchMedia('(prefers-reduced-motion: reduce)').matches;const go=i=>{idx=(i+slides.length)%slides.length;sEl.scrollTo({left:idx*sEl.clientWidth,behavior:reduceM?'auto':'smooth'})};
 const mark=()=>{idx=Math.round(sEl.scrollLeft/Math.max(1,sEl.clientWidth));dEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===idx))};
