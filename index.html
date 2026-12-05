@@ -79,9 +79,10 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
 .hero{position:relative;background:var(--navy2)}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;min-height:clamp(420px,62vh,620px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;min-height:clamp(380px,70vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;
  background:radial-gradient(80% 90% at 75% 30%,#b5262d 0%,var(--navy) 45%,var(--navy2) 100%)}
-.slide .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .bgblur{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(22px) brightness(.55) saturate(1.1)}
+.slide .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(45 8 10/0) 35%,rgb(45 8 10/.8))}
 .slide .wm{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(560px,60vw);opacity:.07;border-radius:50%;filter:grayscale(1) brightness(3)}
 .cap{position:relative;z-index:1;width:100%;max-width:1180px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
@@ -517,18 +518,18 @@ const slides=[
  {photo:"photos/hero-palv.jpg",pos:"50% 60%",zt:"情系家乡 · 牵线搭桥",zs:"陪同郑州航空港区考察团走访荷兰飞行汽车企业 PAL-V",nt:"Bruggen bouwen",ns:"Met een delegatie uit Zhengzhou op bezoek bij PAL-V",zd:"2024年6月",nd:"juni 2024",zp:"荷兰",np:"Nederland",u:news.find(n=>n.d==="2024-06-22").u}
 ];
 const sEl=document.getElementById('slides'),dEl=document.getElementById('dots');
-sEl.innerHTML=slides.map((s,i)=>`<article class="slide" aria-label="${i+1}/${slides.length}">${s.photo?`<img class="photo" src="${s.photo}" alt="" style="object-position:${s.pos||'50% 50%'}" >`:`<img class="wm" src="logo.png" alt="">`}<div class="cap"><div><h2><span lang="zh">${s.zt}</span><span lang="nl">${s.nt}</span><span lang="en">${E(s.nt)}</span></h2>${s.u?`<a class="btn r" style="margin-top:22px" href="${s.u}" target="_blank" rel="noopener"><span lang="zh">阅读报道</span><span lang="nl">Lees meer</span><span lang="en">Read more</span> ↗</a>`:`<a class="btn r" style="margin-top:22px" href="#news"><span lang="zh">看活动动态</span><span lang="nl">Bekijk activiteiten</span><span lang="en">See our activities</span> →</a>`}</div><div class="when"><b><span lang="zh">${s.zd}</span><span lang="nl">${s.nd}</span><span lang="en">${E(s.nd)}</span></b><span lang="zh">${s.zp}</span><span lang="nl">${s.np}</span><span lang="en">${E(s.np)}</span></div></div></article>`).join('');
+sEl.innerHTML=slides.map((s,i)=>`<article class="slide" aria-label="${i+1}/${slides.length}">${s.photo?`<div class="bgblur" style="background-image:url(${s.photo})"></div><img class="photo" src="${s.photo}" alt="">`:`<img class="wm" src="logo.png" alt="">`}<div class="cap"><div><h2><span lang="zh">${s.zt}</span><span lang="nl">${s.nt}</span><span lang="en">${E(s.nt)}</span></h2>${s.u?`<a class="btn r" style="margin-top:22px" href="${s.u}" target="_blank" rel="noopener"><span lang="zh">阅读报道</span><span lang="nl">Lees meer</span><span lang="en">Read more</span> ↗</a>`:`<a class="btn r" style="margin-top:22px" href="#news"><span lang="zh">看活动动态</span><span lang="nl">Bekijk activiteiten</span><span lang="en">See our activities</span> →</a>`}</div><div class="when"><b><span lang="zh">${s.zd}</span><span lang="nl">${s.nd}</span><span lang="en">${E(s.nd)}</span></b><span lang="zh">${s.zp}</span><span lang="nl">${s.np}</span><span lang="en">${E(s.np)}</span></div></div></article>`).join('');
 dEl.innerHTML=slides.map((_,i)=>`<button type="button" aria-label="第${i+1}张" data-i="${i}"></button>`).join('');
-let idx=0;const go=i=>{idx=(i+slides.length)%slides.length;sEl.scrollTo({left:idx*sEl.clientWidth,behavior:'smooth'})};
+let idx=0;const reduceM=matchMedia('(prefers-reduced-motion: reduce)').matches;const go=i=>{idx=(i+slides.length)%slides.length;sEl.scrollTo({left:idx*sEl.clientWidth,behavior:reduceM?'auto':'smooth'})};
 const mark=()=>{idx=Math.round(sEl.scrollLeft/Math.max(1,sEl.clientWidth));dEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===idx))};
 sEl.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
 dEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
-document.getElementById('prev').addEventListener('click',()=>go(idx-1));
+document.getElementById('prev').addEventListener('click',()=>{go(idx-1)});
 document.getElementById('next').addEventListener('click',()=>go(idx+1));
 sEl.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(idx+1);if(e.key==='ArrowLeft')go(idx-1)});
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let timer=(reduce||slides.length<2)?null:setInterval(()=>go(idx+1),7000);
+const reduce=false;let timer=slides.length<2?null:setInterval(()=>go(idx+1),6000);
 if(slides.length<2){document.querySelector('.arrows').style.display='none';dEl.style.display='none'}
-const hero=document.querySelector('.hero');const play=()=>{if(!timer&&!reduce&&slides.length>1)timer=setInterval(()=>go(idx+1),7000)};const stop=()=>{clearInterval(timer);timer=null};hero.addEventListener('pointerenter',stop);hero.addEventListener('pointerleave',play);hero.addEventListener('focusin',stop);hero.addEventListener('focusout',play);
+const hero=document.querySelector('.hero');const play=()=>{if(!timer&&slides.length>1)timer=setInterval(()=>go(idx+1),6000)};const stop=()=>{clearInterval(timer);timer=null};const restart=()=>{stop();play()};hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',play);document.addEventListener('visibilitychange',()=>{document.hidden?stop():play()});
 
 const dest=[
  {t:"heritage",cz:"安阳",cn:"Anyang",z:"殷墟 · 殷墟博物馆",n:"Yin Xu & Yin Xu Museum",b:"世界遗产 2006",bn:"UNESCO 2006",
