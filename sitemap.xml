@@ -1,4 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://chinahenan.nl/</loc><lastmod>2026-12-26</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://chinahenan.nl/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/netherlands/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/netherlands/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/nl/netherlands/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/netherlands/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/en/netherlands/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/netherlands/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/henan/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/nl/henan/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/en/henan/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/henan-travel/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-travel/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-travel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan-travel/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/nl/henan-travel/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-travel/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-travel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan-travel/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/en/henan-travel/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-travel/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-travel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan-travel/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/henan-business/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-business/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-business/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan-business/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/nl/henan-business/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-business/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-business/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan-business/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/en/henan-business/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-business/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-business/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan-business/"/>
+  </url>
 </urlset>
