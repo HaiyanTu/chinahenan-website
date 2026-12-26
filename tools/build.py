@@ -34,12 +34,12 @@ PAGES = {  # slug: (section id, {lang: (title, description)})
                "Henan, cradle of Chinese civilisation: 78 of China's top 100 surnames originate here. Surname origins and Henan's 18 cities with their products and sights."),
     }),
     "surnames": ("surnames-all", {
-        "zh": ("百家姓寻根：47 个源于河南的姓氏与发源地 | 荷兰河南同乡会",
-               "你的姓氏根在河南吗？李、张、陈、黄、林、郑、谢、许、蔡等 47 个姓氏的河南发源地与来源简介，可按姓氏或地名搜索。"),
-        "nl": ("Chinese familienamen uit Henan: 47 namen en hun herkomst | Stichting van Henan",
-               "Komt uw Chinese familienaam uit Henan? Herkomst van 47 familienamen zoals Li, Zhang, Chen, Huang en Lin, doorzoekbaar op naam of plaats."),
-        "en": ("Chinese surnames from Henan: 47 surnames and their origins | Henan Association NL",
-               "Does your Chinese surname come from Henan? Origins of 47 surnames such as Li, Zhang, Chen, Huang and Lin, searchable by name or place."),
+        "zh": ("百家姓寻根：源于河南的姓氏与发源地 | 荷兰河南同乡会",
+               "你的姓氏根在河南吗？李、张、陈、黄、林、郑、谢、许、蔡等姓氏的河南发源地与来源简介，可按姓氏或地名搜索。"),
+        "nl": ("Chinese familienamen uit Henan en hun herkomst | Stichting van Henan",
+               "Komt uw Chinese familienaam uit Henan? Herkomst van familienamen zoals Li, Zhang, Chen, Huang en Lin, doorzoekbaar op naam of plaats."),
+        "en": ("Chinese surnames from Henan and their origins | Henan Association NL",
+               "Does your Chinese surname come from Henan? Origins of surnames such as Li, Zhang, Chen, Huang and Lin, searchable by name or place."),
     }),
     "henan-travel": ("travel", {
         "zh": ("河南旅游攻略：从荷兰出发的河南景点与推荐线路 | 荷兰河南同乡会",
