@@ -15,7 +15,7 @@
 <link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan/">
 <link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan/">
 <link rel="alternate" hreflang="x-default" href="https://chinahenan.nl/henan/">
-<link rel="icon" href="/logo.png">
+<link rel="icon" href="/logo-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -297,7 +297,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
 </head>
 <body>
 <header><nav class="nav" aria-label="主导航">
-  <a class="brand" href="/en/"><img src="/logo.png" width="48" height="48" alt="">
+  <a class="brand" href="/en/"><img src="/logo-v2.png" width="48" height="48" alt="">
     <span class="t"><b><span lang="zh">荷兰河南同乡会</span><span lang="nl">Henan in Nederland</span><span lang="en">Henan in the Netherlands</span></b><small>Stichting van Henan in Nederland</small></span></a>
   <div class="links">
     <a href="/en/#about"><span lang="zh">关于我们</span><span lang="nl">Over ons</span><span lang="en">About us</span></a>
@@ -566,7 +566,7 @@ const slides=[
 ];
 if(document.getElementById('slides')){
 const sEl=document.getElementById('slides'),dEl=document.getElementById('dots');
-sEl.innerHTML=slides.map((s,i)=>`<article class="slide" aria-label="${i+1}/${slides.length}">${s.photo?`<img class="photo" src="${s.photo}" alt="" style="object-position:${s.pos||'50% 50%'}">`:`<img class="wm" src="/logo.png" alt="">`}<div class="cap"><div><h2><span lang="zh">${s.zt}</span><span lang="nl">${s.nt}</span><span lang="en">${E(s.nt)}</span></h2>${s.u?`<a class="btn r capbtn" href="${s.u}" target="_blank" rel="noopener"><span lang="zh">阅读报道</span><span lang="nl">Lees meer</span><span lang="en">Read more</span> ↗</a>`:`<a class="btn r capbtn" href="#news"><span lang="zh">看活动动态</span><span lang="nl">Bekijk activiteiten</span><span lang="en">See our activities</span> →</a>`}</div><div class="when"><b><span lang="zh">${s.zd}</span><span lang="nl">${s.nd}</span><span lang="en">${E(s.nd)}</span></b><span lang="zh">${s.zp}</span><span lang="nl">${s.np}</span><span lang="en">${E(s.np)}</span></div></div></article>`).join('');
+sEl.innerHTML=slides.map((s,i)=>`<article class="slide" aria-label="${i+1}/${slides.length}">${s.photo?`<img class="photo" src="${s.photo}" alt="" style="object-position:${s.pos||'50% 50%'}">`:`<img class="wm" src="/logo-v2.png" alt="">`}<div class="cap"><div><h2><span lang="zh">${s.zt}</span><span lang="nl">${s.nt}</span><span lang="en">${E(s.nt)}</span></h2>${s.u?`<a class="btn r capbtn" href="${s.u}" target="_blank" rel="noopener"><span lang="zh">阅读报道</span><span lang="nl">Lees meer</span><span lang="en">Read more</span> ↗</a>`:`<a class="btn r capbtn" href="#news"><span lang="zh">看活动动态</span><span lang="nl">Bekijk activiteiten</span><span lang="en">See our activities</span> →</a>`}</div><div class="when"><b><span lang="zh">${s.zd}</span><span lang="nl">${s.nd}</span><span lang="en">${E(s.nd)}</span></b><span lang="zh">${s.zp}</span><span lang="nl">${s.np}</span><span lang="en">${E(s.np)}</span></div></div></article>`).join('');
 dEl.innerHTML=slides.map((_,i)=>`<button type="button" aria-label="第${i+1}张" data-i="${i}"></button>`).join('');
 let idx=0;const reduceM=matchMedia('(prefers-reduced-motion: reduce)').matches;const go=i=>{idx=(i+slides.length)%slides.length;sEl.scrollTo({left:idx*sEl.clientWidth,behavior:reduceM?'auto':'smooth'})};
 const mark=()=>{idx=Math.round(sEl.scrollLeft/Math.max(1,sEl.clientWidth));dEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===idx))};

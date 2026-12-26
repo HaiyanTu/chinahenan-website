@@ -65,7 +65,7 @@ src = open(SRC, encoding="utf-8").read()
 
 def absolutize(s):
     s = re.sub(r'(["\'(])photos/', r'\1/photos/', s)
-    s = s.replace('"logo.png"', '"/logo.png"')
+    s = s.replace('"logo-v2.png"', '"/logo-v2.png"')
     return s
 
 
@@ -107,7 +107,7 @@ def lang_switch_js(doc):
 def org_jsonld():
     data = {"@context": "https://schema.org", "@type": "Organization", "name": "Stichting van Henan in Nederland",
             "alternateName": ["荷兰河南同乡会", "Henan Association in the Netherlands"], "url": BASE + "/",
-            "logo": BASE + "/logo.png", "email": "info@chinahenan.nl",
+            "logo": BASE + "/logo-v2.png", "email": "info@chinahenan.nl",
             "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"},
             "identifier": {"@type": "PropertyValue", "propertyID": "KvK", "value": "42006273"}}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>\n"
