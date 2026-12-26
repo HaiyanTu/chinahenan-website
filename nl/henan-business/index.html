@@ -148,7 +148,7 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
 .card .top{background:var(--navy);color:#fff;padding:22px 24px 18px;position:relative;min-height:118px}
 .card .city{font-size:13px;opacity:.75;letter-spacing:.04em;padding-right:110px}
 .card .top h4{margin:4px 0 0;font-family:"Noto Serif SC",serif;font-size:24px;font-weight:900;line-height:1.25}
-.card .top.ph{background-size:cover;background-position:50% 45%;min-height:210px;text-shadow:0 1px 8px rgba(0,0,0,.55);display:flex;flex-direction:column;justify-content:flex-end}
+.card .top.ph{background-size:cover;background-position:50% 45%;min-height:210px;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.7);display:flex;flex-direction:column;justify-content:flex-end}
 .badge{position:absolute;right:16px;top:16px;font-size:12px;border:1px solid rgb(255 255 255/.6);padding:2px 8px;white-space:nowrap}
 .card .body{padding:18px 24px 20px;display:flex;flex-direction:column;flex:1}
 .card .body p{margin:0 0 14px;font-size:15px;color:#4a505a}
@@ -221,8 +221,8 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
 .bizlist{display:grid;gap:28px;margin-top:36px}
 .feat{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);border:1px solid var(--line);background:#fff}
 .feat .cov{color:#fff;padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;min-height:260px;position:relative;overflow:hidden}
-.feat .cov[style]{background-size:cover;background-position:center}
-.feat .cov .ch{text-shadow:0 2px 14px rgba(0,0,0,.45);font-family:"Noto Serif SC",serif;font-weight:900;font-size:120px;line-height:1;opacity:.95}
+.feat .cov[style]{background-size:cover;background-position:center;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 12px rgba(0,0,0,.6)}
+.feat .cov .ch{text-shadow:0 2px 6px rgba(0,0,0,.6),0 0 24px rgba(0,0,0,.5);font-family:"Noto Serif SC",serif;font-weight:900;font-size:120px;line-height:1;opacity:.95}
 .feat .cov .loc{font-size:14px;letter-spacing:.06em;opacity:.85}
 .feat .cov .big{font-family:"Playfair Display","Noto Serif SC",serif;font-size:30px;font-weight:700;line-height:1.1;margin-top:18px}
 .feat .cov .big small{display:block;font-family:inherit;font-size:13px;font-weight:400;opacity:.85;margin-top:4px;line-height:1.4}
@@ -326,7 +326,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
     <div class="bizlist">
 
       <article class="feat" id="biz-diamond">
-        <div class="cov dia" style="background-image:linear-gradient(rgba(10,10,10,.15),rgba(10,10,10,.72)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Fancy_Yellow_Diamond_created_by_Syntechno_LTD.jpg/960px-Fancy_Yellow_Diamond_created_by_Syntechno_LTD.jpg')"><div><div class="loc"><span lang="zh">商丘柘城 · 郑州 · 南阳</span><span lang="nl">Zhecheng · Zhengzhou · Nanyang</span><span lang="en">Zhecheng · Zhengzhou · Nanyang</span></div><div class="ch">钻</div></div>
+        <div class="cov dia" style="background-image:url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Fancy_Yellow_Diamond_created_by_Syntechno_LTD.jpg/960px-Fancy_Yellow_Diamond_created_by_Syntechno_LTD.jpg')"><div><div class="loc"><span lang="zh">商丘柘城 · 郑州 · 南阳</span><span lang="nl">Zhecheng · Zhengzhou · Nanyang</span><span lang="en">Zhecheng · Zhengzhou · Nanyang</span></div><div class="ch">钻</div></div>
           <div class="big">60%+<small><span lang="zh">柘城培育钻石产量占全国比重</span><span lang="nl">aandeel van Zhecheng in de Chinese productie van labdiamant</span><span lang="en">Zhecheng's share of China's lab-grown diamond output</span></small></div></div>
         <div class="body">
           <h3><span lang="zh">河南培育钻石：世界钻石看中国，中国钻石看河南</span><span lang="nl">Labdiamant uit Henan</span><span lang="en">Lab-grown diamonds from Henan</span></h3>
@@ -353,7 +353,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
       </article>
 
       <article class="feat" id="biz-yishengci">
-        <div class="cov yi" style="background-image:linear-gradient(rgba(10,10,10,.15),rgba(10,10,10,.72)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/20251005_Tomb_and_Temple_of_Zhang_Zhongjing_02.jpg/960px-20251005_Tomb_and_Temple_of_Zhang_Zhongjing_02.jpg')"><div><div class="loc"><span lang="zh">南阳 · 邓州</span><span lang="nl">Nanyang · Dengzhou</span><span lang="en">Nanyang · Dengzhou</span></div><div class="ch">医</div></div>
+        <div class="cov yi" style="background-image:url('https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/20251005_Tomb_and_Temple_of_Zhang_Zhongjing_02.jpg/960px-20251005_Tomb_and_Temple_of_Zhang_Zhongjing_02.jpg')"><div><div class="loc"><span lang="zh">南阳 · 邓州</span><span lang="nl">Nanyang · Dengzhou</span><span lang="en">Nanyang · Dengzhou</span></div><div class="ch">医</div></div>
           <div class="big">1800<small><span lang="zh">多年前，张仲景写成《伤寒杂病论》</span><span lang="nl">jaar geleden schreef Zhang Zhongjing zijn klassieker</span><span lang="en">years ago Zhang Zhongjing wrote his classic</span></small></div></div>
         <div class="body">
           <h3><span lang="zh">医圣张仲景与南阳中医药</span><span lang="nl">Zhang Zhongjing, de 'Medische Wijze' uit Nanyang</span><span lang="en">Zhang Zhongjing, the Medical Sage of Nanyang</span></h3>
@@ -381,7 +381,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
       </article>
 
       <article class="feat" id="biz-ai">
-        <div class="cov ai" style="background-image:linear-gradient(rgba(10,10,10,.15),rgba(10,10,10,.72)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Artemis_argyi_plant.jpg/960px-Artemis_argyi_plant.jpg')"><div><div class="loc"><span lang="zh">南阳 · 方城 · 社旗 · 桐柏</span><span lang="nl">Nanyang</span><span lang="en">Nanyang</span></div><div class="ch">艾</div></div>
+        <div class="cov ai" style="background-image:url('https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Artemis_argyi_plant.jpg/960px-Artemis_argyi_plant.jpg')"><div><div class="loc"><span lang="zh">南阳 · 方城 · 社旗 · 桐柏</span><span lang="nl">Nanyang</span><span lang="en">Nanyang</span></div><div class="ch">艾</div></div>
           <div class="big">≈30<small><span lang="zh">万亩艾草，种植面积全国第一</span><span lang="nl">× 10.000 mu bijvoet (ca. 20.000 ha), grootste areaal van China</span><span lang="en">× 10,000 mu of mugwort (about 20,000 ha), China's largest</span></small></div></div>
         <div class="body">
           <h3><span lang="zh">南阳艾：医圣故里的一株草</span><span lang="nl">Nanyang-bijvoet</span><span lang="en">Nanyang mugwort</span></h3>
@@ -408,7 +408,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
       </article>
 
       <article class="feat" id="biz-jun">
-        <div class="cov jun" style="background-image:linear-gradient(rgba(10,10,10,.15),rgba(10,10,10,.72)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Northern_Song_Jun_Ware_Washer.jpg/960px-Northern_Song_Jun_Ware_Washer.jpg')"><div><div class="loc"><span lang="zh">许昌 · 禹州 · 神垕古镇</span><span lang="nl">Yuzhou · Shenhou</span><span lang="en">Yuzhou · Shenhou</span></div><div class="ch">钧</div></div>
+        <div class="cov jun" style="background-image:url('https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Northern_Song_Jun_Ware_Washer.jpg/960px-Northern_Song_Jun_Ware_Washer.jpg')"><div><div class="loc"><span lang="zh">许昌 · 禹州 · 神垕古镇</span><span lang="nl">Yuzhou · Shenhou</span><span lang="en">Yuzhou · Shenhou</span></div><div class="ch">钧</div></div>
           <div class="big">72<small><span lang="zh">道工序，一件钧瓷从选料到烧成</span><span lang="nl">bewerkingsstappen voor één stuk Jun-porselein</span><span lang="en">steps to make a single piece of Jun ware</span></small></div></div>
         <div class="body">
           <h3><span lang="zh">禹州钧瓷：入窑一色，出窑万彩</span><span lang="nl">Jun-porselein uit Yuzhou</span><span lang="en">Jun ware from Yuzhou</span></h3>
@@ -435,7 +435,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
       </article>
 
       <article class="feat" id="biz-food">
-        <div class="cov food" style="background-image:linear-gradient(rgba(10,10,10,.15),rgba(10,10,10,.72)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Henan_Huimian.jpeg/960px-Henan_Huimian.jpeg')"><div><div class="loc"><span lang="zh">郑州 · 周口 · 开封 · 洛阳</span><span lang="nl">Zhengzhou · Xiaoyao · Kaifeng · Luoyang</span><span lang="en">Zhengzhou · Xiaoyao · Kaifeng · Luoyang</span></div><div class="ch">食</div></div>
+        <div class="cov food" style="background-image:url('https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Henan_Huimian.jpeg/960px-Henan_Huimian.jpeg')"><div><div class="loc"><span lang="zh">郑州 · 周口 · 开封 · 洛阳</span><span lang="nl">Zhengzhou · Xiaoyao · Kaifeng · Luoyang</span><span lang="en">Zhengzhou · Xiaoyao · Kaifeng · Luoyang</span></div><div class="ch">食</div></div>
           <div class="big">2026<small><span lang="zh">“中餐”入选联合国人类非遗，逍遥胡辣汤名列其中</span><span lang="nl">Chinese keuken op de UNESCO-erfgoedlijst, met hete-pepersoep uit Xiaoyao</span><span lang="en">Chinese cuisine joins UNESCO's heritage list, including Xiaoyao spicy soup</span></small></div></div>
         <div class="body">
           <h3><span lang="zh">河南美食：一碗面，一碗汤，一座城</span><span lang="nl">De keuken van Henan</span><span lang="en">The food of Henan</span></h3>
@@ -463,7 +463,7 @@ footer p{margin:0;opacity:.85;line-height:1.7}
       </article>
 
       <article class="feat" id="biz-brands">
-        <div class="cov brand" style="background-image:linear-gradient(rgba(10,10,10,.15),rgba(10,10,10,.72)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mixue_store_in_New_York_City_June_2026.jpg/960px-Mixue_store_in_New_York_City_June_2026.jpg')"><div><div class="loc"><span lang="zh">郑州 · 漯河</span><span lang="nl">Zhengzhou · Luohe</span><span lang="en">Zhengzhou · Luohe</span></div><div class="ch">品</div></div>
+        <div class="cov brand" style="background-image:url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mixue_store_in_New_York_City_June_2026.jpg/960px-Mixue_store_in_New_York_City_June_2026.jpg')"><div><div class="loc"><span lang="zh">郑州 · 漯河</span><span lang="nl">Zhengzhou · Luohe</span><span lang="en">Zhengzhou · Luohe</span></div><div class="ch">品</div></div>
           <div class="big">6.4<small><span lang="zh">万家门店，蜜雪冰城是全球门店数最多的餐饮连锁之一</span><span lang="nl">× 10.000 vestigingen: Mixue is een van de grootste ketens ter wereld</span><span lang="en">× 10,000 outlets: Mixue is among the world's largest chains</span></small></div></div>
         <div class="body">
           <h3><span lang="zh">河南品牌：蜜雪冰城与双汇</span><span lang="nl">Merken uit Henan: Mixue en Shuanghui</span><span lang="en">Henan brands: Mixue and Shuanghui</span></h3>
@@ -723,7 +723,7 @@ const tcat={all:["全部","Alles","All"],heritage:["世界遗产","Werelderfgoed
 if(document.getElementById('dest')){
 let tcur="all";const tfEl=document.getElementById('tfil'),dEl2=document.getElementById('dest');
 const renderDest=()=>{tfEl.innerHTML=Object.entries(tcat).filter(([k])=>k==='all'||dest.some(d=>d.t===k)).map(([k,v])=>`<button type="button" data-t="${k}" aria-pressed="${k===tcur}"><span lang="zh">${v[0]}</span><span lang="nl">${v[1]}</span><span lang="en">${v[2]}</span></button>`).join('');
-dEl2.innerHTML=dest.filter(d=>tcur==='all'||d.t===tcur).map(d=>`<article class="card"><div class="top${d.img?' ph':''}" ${d.img?`style="background-image:linear-gradient(rgba(0,0,0,0) 30%,rgba(0,0,0,.68)),url('${d.img}')"`:''}><span class="badge"><span lang="zh">${d.b}</span><span lang="nl">${d.bn}</span><span lang="en">${E(d.bn)}</span></span><div class="city"><span lang="zh">${d.cz}</span><span lang="nl">${d.cn}</span><span lang="en">${E(d.cn)}</span></div><h4><span lang="zh">${d.z}</span><span lang="nl">${d.n}</span><span lang="en">${E(d.n)}</span></h4></div><div class="body"><p><span lang="zh">${d.dz}</span><span lang="nl">${d.dn}</span><span lang="en">${E(d.dn)}</span></p><div class="links">${d.l.map(x=>{const t=x[0].split('|');return `<a href="${x[1]}" target="_blank" rel="noopener">${t.length>1?`<span lang="zh">${t[0]}</span><span lang="nl">${t[1]}</span><span lang="en">${t[2]}</span>`:t[0]} ↗</a>`}).join('')}</div></div></article>`).join('');};
+dEl2.innerHTML=dest.filter(d=>tcur==='all'||d.t===tcur).map(d=>`<article class="card"><div class="top${d.img?' ph':''}" ${d.img?`style="background-image:url('${d.img}')"`:''}><span class="badge"><span lang="zh">${d.b}</span><span lang="nl">${d.bn}</span><span lang="en">${E(d.bn)}</span></span><div class="city"><span lang="zh">${d.cz}</span><span lang="nl">${d.cn}</span><span lang="en">${E(d.cn)}</span></div><h4><span lang="zh">${d.z}</span><span lang="nl">${d.n}</span><span lang="en">${E(d.n)}</span></h4></div><div class="body"><p><span lang="zh">${d.dz}</span><span lang="nl">${d.dn}</span><span lang="en">${E(d.dn)}</span></p><div class="links">${d.l.map(x=>{const t=x[0].split('|');return `<a href="${x[1]}" target="_blank" rel="noopener">${t.length>1?`<span lang="zh">${t[0]}</span><span lang="nl">${t[1]}</span><span lang="en">${t[2]}</span>`:t[0]} ↗</a>`}).join('')}</div></div></article>`).join('');};
 tfEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tcur=b.dataset.t;renderDest()});renderDest();
 }
 
