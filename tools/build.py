@@ -33,6 +33,14 @@ PAGES = {  # slug: (section id, {lang: (title, description)})
         "en": ("About Henan: cradle of Chinese civilisation, surname roots and 18 cities | Henan Association NL",
                "Henan, cradle of Chinese civilisation: 78 of China's top 100 surnames originate here. Surname origins and Henan's 18 cities with their products and sights."),
     }),
+    "surnames": ("surnames-all", {
+        "zh": ("百家姓寻根：47 个源于河南的姓氏与发源地 | 荷兰河南同乡会",
+               "你的姓氏根在河南吗？李、张、陈、黄、林、郑、谢、许、蔡等 47 个姓氏的河南发源地与来源简介，可按姓氏或地名搜索。"),
+        "nl": ("Chinese familienamen uit Henan: 47 namen en hun herkomst | Stichting van Henan",
+               "Komt uw Chinese familienaam uit Henan? Herkomst van 47 familienamen zoals Li, Zhang, Chen, Huang en Lin, doorzoekbaar op naam of plaats."),
+        "en": ("Chinese surnames from Henan: 47 surnames and their origins | Henan Association NL",
+               "Does your Chinese surname come from Henan? Origins of 47 surnames such as Li, Zhang, Chen, Huang and Lin, searchable by name or place."),
+    }),
     "henan-travel": ("travel", {
         "zh": ("河南旅游攻略：从荷兰出发的河南景点与推荐线路 | 荷兰河南同乡会",
                "从荷兰去河南旅游：殷墟、龙门石窟、少林寺、云台山、老君山、鸡公山等景点，7 天中原文明之旅、南阳山水、寻根拜祖推荐线路。"),
@@ -50,7 +58,7 @@ PAGES = {  # slug: (section id, {lang: (title, description)})
                "Henan's signature industries and business matchmaking: lab-grown diamonds, Chinese medicine, Nanyang mugwort, Jun ware, Henan food and brands."),
     }),
 }
-HOME_ANCHORS_TO_PAGES = {"netherlands": "netherlands", "henan": "henan", "travel": "henan-travel", "business": "henan-business"}
+HOME_ANCHORS_TO_PAGES = {"netherlands": "netherlands", "henan": "henan", "travel": "henan-travel", "business": "henan-business", "surnames-all": "surnames"}
 
 src = open(SRC, encoding="utf-8").read()
 
@@ -107,7 +115,8 @@ def org_jsonld():
 
 def footer_links(lang):
     names = {"": ("首页", "Home", "Home"), "netherlands": ("家在荷兰", "Nederland", "Netherlands"),
-             "henan": ("河南风采 · 百家姓", "Henan · familienamen", "Henan · surnames"),
+             "henan": ("河南风采", "Henan", "Henan"),
+             "surnames": ("百家姓寻根", "Familienamen", "Surnames"),
              "henan-travel": ("河南旅游", "Reizen naar Henan", "Henan travel"),
              "henan-business": ("河南优品", "Zakelijk", "Business")}
     out = []
@@ -116,8 +125,14 @@ def footer_links(lang):
     return '<p class="sitelinks">' + " · ".join(out) + "</p>\n"
 
 
+def strip_subpage_only(doc):
+    return re.sub(r'<section class="[^"]*" id="[^"]*" data-subpage-only>.*?</section>\n?', "", doc, flags=re.S)
+
+
 def build_home(lang):
     doc = head_meta(src, lang, "")
+    doc = strip_subpage_only(doc)
+    doc = doc.replace('href="#surnames-all"', f'href="{path(lang, "surnames")}"')
     doc = lang_switch_js(doc)
     doc = doc.replace("</head>", org_jsonld() + "</head>", 1)
     doc = doc.replace('    <p>info@chinahenan.nl · KvK', footer_links(lang) + '    <p>info@chinahenan.nl · KvK', 1)
@@ -153,14 +168,18 @@ def build_sub(lang, slug):
         return f'href="{path(lang, HOME_ANCHORS_TO_PAGES[a])}"' if a in HOME_ANCHORS_TO_PAGES else f'href="{pre}/#{a}"'
     header = re.sub(r'href="#([a-z-]+)"', fix, header)
     section = extract(r'<section class="[^"]*" id="' + sec_id + '"', doc)
-    section = re.sub(r'href="#(business|travel|netherlands|henan)"', lambda m: f'href="{path(lang, HOME_ANCHORS_TO_PAGES[m.group(1)])}"', section)
+    section = section.replace(" data-subpage-only", "")
+    section = re.sub(r'href="#(business|travel|netherlands|henan|surnames-all)"', lambda m: f'href="{path(lang, HOME_ANCHORS_TO_PAGES[m.group(1)])}"', section)
+    modal = ""
+    if 'class="sn"' in section:
+        i = doc.index('<div class="snmodal"'); modal = doc[i:doc.index("</div></div></div>", i) + len("</div></div></div>")]
     footer = doc[doc.index("<footer"):doc.index("</footer>") + len("</footer>")]
     footer = footer.replace('    <p>info@chinahenan.nl · KvK', footer_links(lang) + '    <p>info@chinahenan.nl · KvK', 1)
     cta = (f'<section class="band" style="padding-block:36px;text-align:center"><div class="wrap">'
            f'<a class="btn r" href="{pre}/#join"><span lang="zh">加入荷兰河南同乡会</span><span lang="nl">Sluit u aan bij de stichting</span><span lang="en">Join the association</span></a> '
            f'<a class="btn o" style="color:var(--navy)" href="{pre}/"><span lang="zh">返回首页</span><span lang="nl">Naar de homepage</span><span lang="en">Back to home</span></a></div></section>')
     scripts = "".join(re.findall(r"<script>.*?</script>", doc[doc.index("</footer>"):], flags=re.S))
-    out = head + body_open + "\n" + header + "\n<main>\n" + section + "\n" + cta + "\n</main>\n" + footer + "\n" + scripts + "\n</body>\n</html>\n"
+    out = head + body_open + "\n" + header + "\n<main>\n" + section + "\n" + cta + "\n</main>\n" + modal + "\n" + footer + "\n" + scripts + "\n</body>\n</html>\n"
     return absolutize(out)
 
 

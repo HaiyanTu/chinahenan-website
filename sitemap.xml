@@ -45,6 +45,21 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/henan/"/>
   </url>
+  <url><loc>https://chinahenan.nl/surnames/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/surnames/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/surnames/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/surnames/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/nl/surnames/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/surnames/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/surnames/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/surnames/"/>
+  </url>
+  <url><loc>https://chinahenan.nl/en/surnames/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/surnames/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/surnames/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chinahenan.nl/en/surnames/"/>
+  </url>
   <url><loc>https://chinahenan.nl/henan-travel/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://chinahenan.nl/henan-travel/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://chinahenan.nl/nl/henan-travel/"/>
