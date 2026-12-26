@@ -62,6 +62,7 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
     <a href="#news"><span lang="zh">活动动态</span><span lang="nl">Nieuws</span><span lang="en">News</span></a>
     <a href="#henan"><span lang="zh">河南风采</span><span lang="nl">Henan</span><span lang="en">Henan</span></a>
     <a href="#travel"><span lang="zh">河南旅游</span><span lang="nl">Reizen</span><span lang="en">Travel</span></a>
+    <a href="#business"><span lang="zh">河南优品</span><span lang="nl">Zakelijk</span><span lang="en">Business</span></a>
     <a href="#sponsor"><span lang="zh">合作伙伴</span><span lang="nl">Partners</span><span lang="en">Partners</span></a>
     <a href="#join"><span lang="zh">加入我们</span><span lang="nl">Sluit u aan</span><span lang="en">Join us</span></a>
   </div>
@@ -273,6 +274,141 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
         <a class="btn" href="mailto:info@chinahenan.nl?subject=%E6%97%85%E6%B8%B8%E6%8E%A8%E5%B9%BF%E5%90%88%E4%BD%9C">info@chinahenan.nl</a>
       </div>
     </div>
+  </div>
+</section>
+
+<style>
+.biz{background:#fff}
+.bizlist{display:grid;gap:28px;margin-top:36px}
+.feat{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);border:1px solid var(--line);background:#fff}
+.feat .cov{color:#fff;padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;min-height:260px;position:relative;overflow:hidden}
+.feat .cov .ch{font-family:"Noto Serif SC",serif;font-weight:900;font-size:120px;line-height:1;opacity:.95}
+.feat .cov .loc{font-size:14px;letter-spacing:.06em;opacity:.85}
+.feat .cov .big{font-family:"Playfair Display","Noto Serif SC",serif;font-size:30px;font-weight:700;line-height:1.1;margin-top:18px}
+.feat .cov .big small{display:block;font-family:inherit;font-size:13px;font-weight:400;opacity:.85;margin-top:4px;line-height:1.4}
+.cov.dia{background:radial-gradient(90% 80% at 80% 10%,#56606e 0%,#2b323c 55%,#1b2027 100%)}
+.cov.yi{background:radial-gradient(90% 80% at 80% 10%,#b5262d 0%,var(--navy) 50%,var(--navy2) 100%)}
+.cov.ai{background:radial-gradient(90% 80% at 80% 10%,#6f8a5c 0%,#45603d 55%,#2f4429 100%)}
+.feat .body{padding:26px 30px 24px}
+.feat h3{font-family:"Noto Serif SC",serif;font-size:26px;color:var(--navy);margin:0 0 4px}
+.feat .sub{color:var(--mute);margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 22px;margin:0 0 16px;padding:0;list-style:none}
+.facts li{border-left:3px solid var(--red);padding:2px 0 2px 12px;font-size:15px;color:#3d434c}
+.opp{background:var(--soft);padding:14px 18px;margin:0 0 14px}
+.opp b{color:var(--red)}
+.opp ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.feat details summary{cursor:pointer;color:var(--navy);font-weight:700}
+.feat details[open] summary{margin-bottom:10px}
+.feat details p{margin:0 0 12px;color:#3d434c}
+.bizcta{margin-top:40px;background:var(--navy);color:#fff;padding:30px 32px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 36px;align-items:center}
+.bizcta h3{font-family:"Noto Serif SC",serif;font-size:24px;margin:0 0 8px}
+.bizcta ul{margin:0;padding-left:18px}
+.bizcta .btn{background:#fff;color:var(--navy);font-weight:700}
+.bizsrc{font-size:13px;color:var(--mute);margin:16px 0 0}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat .cov{min-height:200px}.feat .cov .ch{font-size:84px}.bizcta{grid-template-columns:1fr}}
+</style>
+<section class="band biz" id="business">
+  <div class="wrap">
+    <div class="lead-in"><span lang="zh">河南优品 · 商务对接</span><span lang="nl">ZAKEN MET HENAN</span><span lang="en">BUSINESS WITH HENAN</span></div>
+    <h2><span lang="zh">从中原出发的好产品</span><span lang="nl">Sterke producten uit het hart van China</span><span lang="en">Great products from the heart of China</span></h2>
+    <p style="max-width:46em;color:var(--mute);margin:10px 0 0"><span lang="zh">河南不只有历史，也有走向世界的产业。我们挑选了三张河南名片：培育钻石、医圣故里的中医药文化和南阳艾。同乡会可以帮荷兰和欧洲的企业对接河南的工厂、机构和产地。</span><span lang="nl">Henan heeft niet alleen geschiedenis, maar ook industrieën met wereldwijde betekenis. We lichten er drie uit: laboratoriumdiamant, de traditionele Chinese geneeskunde uit de geboortestreek van Zhang Zhongjing, en Nanyang-bijvoet. De stichting helpt bedrijven uit Nederland en Europa in contact te komen met fabrikanten, instellingen en producenten in Henan.</span><span lang="en">Henan is not only history; it is also home to industries with global reach. We highlight three: lab-grown diamonds, traditional Chinese medicine from the hometown of Zhang Zhongjing, and Nanyang mugwort. The association can connect companies in the Netherlands and Europe with factories, institutions and growers in Henan.</span></p>
+
+    <div class="bizlist">
+
+      <article class="feat" id="biz-diamond">
+        <div class="cov dia"><div><div class="loc"><span lang="zh">商丘柘城 · 郑州 · 南阳</span><span lang="nl">Zhecheng · Zhengzhou · Nanyang</span><span lang="en">Zhecheng · Zhengzhou · Nanyang</span></div><div class="ch">钻</div></div>
+          <div class="big">60%+<small><span lang="zh">柘城培育钻石产量占全国比重</span><span lang="nl">aandeel van Zhecheng in de Chinese productie van labdiamant</span><span lang="en">Zhecheng's share of China's lab-grown diamond output</span></small></div></div>
+        <div class="body">
+          <h3><span lang="zh">河南培育钻石：世界钻石看中国，中国钻石看河南</span><span lang="nl">Labdiamant uit Henan</span><span lang="en">Lab-grown diamonds from Henan</span></h3>
+          <p class="sub"><span lang="zh">从工业磨料到珠宝首饰和芯片散热材料</span><span lang="nl">Van industrieel slijpmiddel tot sieraden en koelmateriaal voor chips</span><span lang="en">From industrial abrasives to jewellery and chip cooling materials</span></p>
+          <ul class="facts">
+            <li><span lang="zh">中国第一颗人造金刚石诞生在郑州磨料磨具磨削研究所</span><span lang="nl">China's eerste synthetische diamant werd gemaakt in een onderzoeksinstituut in Zhengzhou</span><span lang="en">China's first synthetic diamond was made at a research institute in Zhengzhou</span></li>
+            <li><span lang="zh">柘城县有超硬材料企业 220 多家，年产培育钻石约 1000 万克拉</span><span lang="nl">Zhecheng telt ruim 220 bedrijven in superharde materialen en maakt ca. 10 miljoen karaat labdiamant per jaar</span><span lang="en">Zhecheng has 220+ superhard-materials firms and makes about 10 million carats of lab-grown diamond a year</span></li>
+            <li><span lang="zh">金刚石微粉产量和出口占全国 90% 以上</span><span lang="nl">Meer dan 90% van China's productie en export van diamantpoeder</span><span lang="en">Over 90% of China's diamond micro-powder output and exports</span></li>
+            <li><span lang="zh">郑州、南阳、商丘、许昌共建国家级超硬材料产业集群</span><span lang="nl">Zhengzhou, Nanyang, Shangqiu en Xuchang vormen samen een nationaal cluster</span><span lang="en">Zhengzhou, Nanyang, Shangqiu and Xuchang form a national industry cluster</span></li>
+          </ul>
+          <div class="opp"><b><span lang="zh">合作机会</span><span lang="nl">Kansen</span><span lang="en">Opportunities</span></b>
+            <ul>
+              <li><span lang="zh">珠宝品牌和零售商：裸钻、成品首饰采购和贴牌生产</span><span lang="nl">Juweliers en merken: losse stenen, sieraden en private label</span><span lang="en">Jewellers and brands: loose stones, finished jewellery and private label</span></li>
+              <li><span lang="zh">工业用户：金刚石工具、微粉、散热片和半导体材料</span><span lang="nl">Industrie: diamantgereedschap, poeder, koellichamen en halfgeleidermaterialen</span><span lang="en">Industry: diamond tools, powders, heat spreaders and semiconductor materials</span></li>
+              <li><span lang="zh">组织去柘城考察工厂</span><span lang="nl">Fabrieksbezoeken in Zhecheng</span><span lang="en">Factory visits to Zhecheng</span></li>
+            </ul></div>
+          <details><summary><span lang="zh">阅读全文</span><span lang="nl">Lees het hele verhaal</span><span lang="en">Read the full story</span></summary>
+            <p><span lang="zh">商丘市柘城县是一个没有钻石矿的平原农业县，如今却被称为“中国钻石之都”。上世纪 80 年代初，郑州磨料磨具磨削研究所的工程师冯金章回到家乡柘城，参与创办了县里第一家金刚石厂，从此带出了一批技术骨干，产业一步步发展起来。</span><span lang="nl">Zhecheng, een landbouwdistrict in Shangqiu zonder één diamantmijn, staat nu bekend als de 'diamanthoofdstad van China'. Begin jaren tachtig keerde ingenieur Feng Jinzhang van het slijpmiddeleninstituut in Zhengzhou terug naar zijn geboortestreek en hielp hij de eerste diamantfabriek van het district op te richten. Uit die fabriek kwam een generatie vakmensen voort, en de sector groeide stap voor stap.</span><span lang="en">Zhecheng, a farming county in Shangqiu with no diamond mines at all, is now called China's 'diamond capital'. In the early 1980s, engineer Feng Jinzhang of the abrasives institute in Zhengzhou returned to his hometown and helped found the county's first diamond factory. It trained a generation of technicians, and the industry grew step by step.</span></p>
+            <p><span lang="zh">培育钻石用六面顶压机模拟地下的高温高压，一般 7 到 15 天就能长出一颗高纯度的钻石原石。它和天然钻石的成分、硬度相同，价格只有天然钻石的五分之一到十分之一。柘城企业推出的一颗 156.47 克拉原石，经国际宝石研究院（IGI）认证，是全球已知最大的培育钻石单晶。</span><span lang="nl">Labdiamant groeit in hydraulische persen die de hoge druk en temperatuur diep in de aarde nabootsen. Binnen 7 tot 15 dagen ontstaat een zuivere ruwe steen. Hij heeft dezelfde samenstelling en hardheid als natuurlijke diamant, maar kost een vijfde tot een tiende. Een steen van 156,47 karaat van een bedrijf uit Zhecheng is volgens het International Gemological Institute (IGI) het grootste bekende eenkristal labdiamant ter wereld.</span><span lang="en">Lab-grown diamonds form in presses that recreate the heat and pressure deep underground, producing a pure rough stone in 7 to 15 days. They share the composition and hardness of mined diamonds at a fifth to a tenth of the price. A 156.47-carat rough stone from a Zhecheng company was certified by the International Gemological Institute (IGI) as the largest known lab-grown single crystal.</span></p>
+            <p><span lang="zh">金刚石的用途远不止首饰。它硬度高、导热好，被用于精密加工、石油勘探、汽车和航空航天，近年来还延伸到芯片散热和第四代半导体材料。河南是全国超硬材料产业链最完整的省份，郑州、南阳、商丘、许昌四市联合组成了国家级产业集群。</span><span lang="nl">Diamant is veel meer dan een sieraad. Door zijn hardheid en warmtegeleiding wordt het gebruikt in precisiebewerking, olie-exploratie, auto- en luchtvaartindustrie, en de laatste jaren ook voor koeling van chips en nieuwe halfgeleiders. Henan heeft de meest complete keten van superharde materialen in China; Zhengzhou, Nanyang, Shangqiu en Xuchang vormen samen een nationaal erkend cluster.</span><span lang="en">Diamond is far more than jewellery. Its hardness and heat conduction make it vital in precision machining, oil exploration, cars and aerospace, and lately in chip cooling and next-generation semiconductors. Henan has China's most complete superhard-materials supply chain, and Zhengzhou, Nanyang, Shangqiu and Xuchang form a nationally recognised cluster.</span></p>
+            <p><span lang="zh">荷兰紧邻安特卫普这个世界钻石贸易中心，对欧洲珠宝商来说，河南是值得直接对接的源头。同乡会可以介绍工厂、安排考察和翻译。在欧洲销售时，培育钻石须清楚标明是实验室培育的。</span><span lang="nl">Nederland ligt naast Antwerpen, het wereldcentrum van de diamanthandel. Voor Europese juweliers is Henan een bron om rechtstreeks mee te werken. Wij kunnen fabrieken voorstellen, bezoeken regelen en tolken. Bij verkoop in Europa moet labdiamant duidelijk als laboratoriumgekweekt worden aangeduid.</span><span lang="en">The Netherlands sits next to Antwerp, the world's diamond-trading hub, and for European jewellers Henan is a source worth dealing with directly. We can introduce factories, arrange visits and interpret. When sold in Europe, lab-grown diamonds must be clearly labelled as laboratory-grown.</span></p>
+          </details>
+        </div>
+      </article>
+
+      <article class="feat" id="biz-yishengci">
+        <div class="cov yi"><div><div class="loc"><span lang="zh">南阳</span><span lang="nl">Nanyang</span><span lang="en">Nanyang</span></div><div class="ch">医</div></div>
+          <div class="big">1988<small><span lang="zh">医圣祠被列为全国重点文物保护单位</span><span lang="nl">Beschermd nationaal monument</span><span lang="en">Listed as a major national heritage site</span></small></div></div>
+        <div class="body">
+          <h3><span lang="zh">南阳医圣祠：中医药的源头之一</span><span lang="nl">De tempel van de Medische Wijze in Nanyang</span><span lang="en">The Temple of the Medical Sage, Nanyang</span></h3>
+          <p class="sub"><span lang="zh">纪念东汉“医圣”张仲景的墓祠</span><span lang="nl">Graf en gedenktempel van Zhang Zhongjing, de 'Medische Wijze' uit de Han-tijd</span><span lang="en">Tomb and memorial temple of Zhang Zhongjing, the Han-dynasty 'Medical Sage'</span></p>
+          <ul class="facts">
+            <li><span lang="zh">张仲景著《伤寒杂病论》，被誉为“方书之祖”</span><span lang="nl">Zhang Zhongjing schreef het klassieke werk over koortsziekten, de basis van de Chinese kruidengeneeskunde</span><span lang="en">Zhang Zhongjing wrote the classic treatise on fevers that founded Chinese herbal prescription</span></li>
+            <li><span lang="zh">医圣祠始建于明代，藏有《伤寒杂病论》白云阁藏本</span><span lang="nl">De tempel dateert uit de Ming-tijd en bewaart een zeldzame volledige editie van dat werk</span><span lang="en">Founded in the Ming dynasty, it holds a rare complete edition of the treatise</span></li>
+            <li><span lang="zh">南阳是国家中医药综合改革试验区</span><span lang="nl">Nanyang is een nationale proefregio voor traditionele Chinese geneeskunde</span><span lang="en">Nanyang is a national pilot zone for traditional Chinese medicine</span></li>
+            <li><span lang="zh">每年举办张仲景医药文化节和仲景论坛</span><span lang="nl">Jaarlijks Zhang Zhongjing-festival en -forum</span><span lang="en">Annual Zhang Zhongjing medicine festival and forum</span></li>
+          </ul>
+          <div class="opp"><b><span lang="zh">合作机会</span><span lang="nl">Kansen</span><span lang="en">Opportunities</span></b>
+            <ul>
+              <li><span lang="zh">中医诊所和协会：去南阳研学、培训和学术交流</span><span lang="nl">Praktijken en verenigingen: studiereizen, opleiding en uitwisseling</span><span lang="en">Clinics and associations: study tours, training and academic exchange</span></li>
+              <li><span lang="zh">健康旅游和中医文化体验团</span><span lang="nl">Gezondheidsreizen en cultuurreizen rond Chinese geneeskunde</span><span lang="en">Wellness and TCM culture tours</span></li>
+              <li><span lang="zh">符合欧盟法规的中药材和健康产品贸易</span><span lang="nl">Handel in kruiden en gezondheidsproducten die aan EU-regels voldoen</span><span lang="en">Trade in herbs and wellness products that meet EU rules</span></li>
+            </ul></div>
+          <details><summary><span lang="zh">阅读全文</span><span lang="nl">Lees het hele verhaal</span><span lang="en">Read the full story</span></summary>
+            <p><span lang="zh">张仲景是东汉南阳人，被举为孝廉，官至长沙太守。当时伤寒病流行，他留心收集民间药方，研究病因和疗法，写成《伤寒杂病论》。这部书确立了六经辨证体系，奠定了中医辨证论治的基础，被誉为“方书之祖”。后世流传的《伤寒论》和《金匮要略》都出自这部书。</span><span lang="nl">Zhang Zhongjing kwam uit Nanyang en leefde in de Oostelijke Han-dynastie; hij werd prefect van Changsha. Toen er een epidemie van koortsziekten heerste, verzamelde hij volksrecepten en onderzocht hij oorzaken en behandelingen. Zo ontstond zijn verhandeling over koorts- en andere ziekten, die de basis legde voor de diagnose en behandeling in de Chinese geneeskunde. Twee bekende klassiekers die nog steeds worden bestudeerd, komen uit dit werk voort.</span><span lang="en">Zhang Zhongjing came from Nanyang in the Eastern Han dynasty and rose to be prefect of Changsha. During epidemics of febrile disease he collected folk remedies and studied causes and cures, producing his treatise on fevers and miscellaneous diseases. It set up the diagnostic framework of Chinese medicine and earned the title 'ancestor of prescriptions'; two classics still studied today derive from it.</span></p>
+            <p><span lang="zh">医圣祠位于南阳城东温凉河畔，是一组汉风建筑群，张仲景墓就在祠内。这里收藏文物 100 多件（套）、古籍文献一万多册，镇馆之宝是目前发现最完整的白云阁藏本《伤寒杂病论》。医圣祠 1988 年被列为全国重点文物保护单位，“医圣张仲景祭祀”是河南省非物质文化遗产。</span><span lang="nl">De tempel ligt aan de oostkant van Nanyang en is gebouwd in Han-stijl; het graf van Zhang Zhongjing bevindt zich op het terrein. De collectie omvat ruim honderd voorwerpen en meer dan tienduizend oude boeken en documenten. Het pronkstuk is de meest complete bekende editie van zijn verhandeling. Sinds 1988 is de tempel een beschermd nationaal monument, en de herdenkingsceremonie staat op de lijst van immaterieel erfgoed van Henan.</span><span lang="en">The temple stands on the east side of Nanyang in Han-style architecture, with Zhang's tomb inside. Its collection includes more than a hundred artefacts and over ten thousand old books and documents, crowned by the most complete known edition of his treatise. It became a major national heritage site in 1988, and the memorial ceremony is listed as intangible heritage of Henan.</span></p>
+            <p><span lang="zh">南阳自古有“信中医、爱中医、用中医”的传统，中药材资源有两千多种，被称为“天然药库”。以医圣祠为中心的医圣文化园建有张仲景博物馆、中医药体验馆等十几个场馆。南阳还是全国中医药服务贸易先行先试重点区域城市。</span><span lang="nl">Nanyang heeft een lange traditie in Chinese geneeskunde en kent meer dan tweeduizend soorten geneeskrachtige planten; de streek wordt wel de 'natuurlijke apotheek' genoemd. Rond de tempel is een cultuurpark gebouwd met een museum, een belevingscentrum en andere zalen. Nanyang is ook een proefstad voor internationale handel in TCM-diensten.</span><span lang="en">Nanyang has long embraced Chinese medicine and counts more than two thousand medicinal plant species, earning it the name 'natural pharmacy'. A culture park around the temple includes a Zhang Zhongjing museum, a hands-on TCM centre and other halls, and the city is a national pilot for trade in TCM services.</span></p>
+            <p><span lang="zh">荷兰有不少中医诊所、针灸师和中医爱好者。同乡会可以帮助组织去南阳的研学团，对接当地的中医院、院校和企业，也欢迎南阳的中医药机构来荷兰交流推介。</span><span lang="nl">In Nederland zijn veel TCM-praktijken, acupuncturisten en liefhebbers. Wij kunnen studiereizen naar Nanyang organiseren en contact leggen met ziekenhuizen, opleidingen en bedrijven daar. Ook instellingen uit Nanyang die zich in Nederland willen presenteren, zijn welkom.</span><span lang="en">The Netherlands has many TCM clinics, acupuncturists and enthusiasts. We can organise study tours to Nanyang and connect you with hospitals, colleges and companies there, and we welcome Nanyang institutions that want to present themselves in the Netherlands.</span></p>
+          </details>
+        </div>
+      </article>
+
+      <article class="feat" id="biz-ai">
+        <div class="cov ai"><div><div class="loc"><span lang="zh">南阳 · 方城 · 社旗 · 桐柏</span><span lang="nl">Nanyang</span><span lang="en">Nanyang</span></div><div class="ch">艾</div></div>
+          <div class="big">≈30<small><span lang="zh">万亩艾草，种植面积全国第一</span><span lang="nl">× 10.000 mu bijvoet (ca. 20.000 ha), grootste areaal van China</span><span lang="en">× 10,000 mu of mugwort (about 20,000 ha), China's largest</span></small></div></div>
+        <div class="body">
+          <h3><span lang="zh">南阳艾：医圣故里的一株草</span><span lang="nl">Nanyang-bijvoet</span><span lang="en">Nanyang mugwort</span></h3>
+          <p class="sub"><span lang="zh">国家地理标志保护产品</span><span lang="nl">Beschermde geografische aanduiding in China</span><span lang="en">Protected geographical indication in China</span></p>
+          <ul class="facts">
+            <li><span lang="zh">列入全国 20 味重点发展的华中道地药材</span><span lang="nl">Erkend als een van de belangrijkste streekgebonden geneeskrachtige kruiden</span><span lang="en">Recognised as one of China's key authentic regional herbs</span></li>
+            <li><span lang="zh">2021 年获地理标志证明商标，2024 年获国家地理标志保护产品认定</span><span lang="nl">Geografisch merk sinds 2021, beschermde aanduiding sinds 2024</span><span lang="en">Geographical trademark in 2021, protected indication in 2024</span></li>
+            <li><span lang="zh">叶厚绒多，挥发油和黄酮含量高，香气浓郁</span><span lang="nl">Dikke, wollige bladeren met veel etherische olie en een sterke geur</span><span lang="en">Thick, downy leaves rich in essential oil, with a strong aroma</span></li>
+            <li><span lang="zh">种植、加工企业和服务机构近 2000 家</span><span lang="nl">Bijna 2000 telers, verwerkers en dienstverleners</span><span lang="en">Nearly 2,000 growers, processors and service firms</span></li>
+          </ul>
+          <div class="opp"><b><span lang="zh">合作机会</span><span lang="nl">Kansen</span><span lang="en">Opportunities</span></b>
+            <ul>
+              <li><span lang="zh">针灸诊所和批发商：艾绒、艾条、艾灸用品</span><span lang="nl">Acupunctuurpraktijken en groothandels: moxawol, moxarollen en benodigdheden</span><span lang="en">Acupuncture clinics and wholesalers: moxa wool, moxa sticks and supplies</span></li>
+              <li><span lang="zh">健康和护理品牌：精油、贴剂、香囊、足浴包等贴牌合作</span><span lang="nl">Wellness-merken: oliën, pleisters, geurzakjes en private label</span><span lang="en">Wellness brands: oils, patches, sachets and private label</span></li>
+              <li><span lang="zh">产地考察和溯源采购</span><span lang="nl">Bezoek aan teeltgebieden en traceerbare inkoop</span><span lang="en">Visits to growing areas and traceable sourcing</span></li>
+            </ul></div>
+          <details><summary><span lang="zh">阅读全文</span><span lang="nl">Lees het hele verhaal</span><span lang="en">Read the full story</span></summary>
+            <p><span lang="zh">“手执艾旗招百福，门悬蒲剑斩千邪。”端午挂艾、用艾灸调理身体，是中国人延续了上千年的习惯。南阳位于伏牛山、桐柏山之间，气候和土壤都适合艾草生长，自古就是著名的“艾草之乡”。</span><span lang="nl">Bijvoet bij de deur hangen tijdens het Drakenbootfestival en moxibustie gebruiken voor de gezondheid: in China is dat al duizenden jaren gewoonte. Nanyang ligt tussen de Funiu- en Tongbai-bergen, met een klimaat en bodem die ideaal zijn voor bijvoet. De streek staat van oudsher bekend als 'thuisland van de bijvoet'.</span><span lang="en">Hanging mugwort at the door for the Dragon Boat Festival and using moxibustion for health are customs going back thousands of years in China. Nanyang lies between the Funiu and Tongbai mountains, whose climate and soil suit mugwort perfectly, and has long been known as its homeland.</span></p>
+            <p><span lang="zh">南阳艾以叶片肥厚、绒毛细密、香气浓郁著称，含绒量大，挥发油和黄酮等有效成分含量高。2018 年它被列为华中地区重点发展的 20 味道地药材之一，2021 年获得地理标志证明商标，2024 年又被国家知识产权局认定为国家地理标志保护产品。</span><span lang="nl">Nanyang-bijvoet heeft dikke bladeren met fijne, dichte haartjes en een sterke geur. Het levert veel moxawol op en bevat veel etherische olie en flavonoïden. In 2018 werd het opgenomen in de lijst van belangrijke streekkruiden, in 2021 kreeg het een geografisch merk, en in 2024 erkende het Chinese octrooibureau het als beschermde geografische aanduiding.</span><span lang="en">Nanyang mugwort is known for thick leaves with dense fine hairs and a strong scent. It yields plenty of moxa wool and is rich in essential oils and flavonoids. It was named a key regional herb in 2018, gained a geographical trademark in 2021, and was recognised by China's intellectual property office as a protected geographical indication in 2024.</span></p>
+            <p><span lang="zh">如今南阳的艾草种植面积约 30 万亩，居全国第一，桐柏、方城、社旗是主产区。从种植、收购到加工，产品包括艾绒、艾条、艾贴、艾叶精油、香囊和坐垫等，带动了 30 多万农民增收，产品销往全国和海外。</span><span lang="nl">Nanyang heeft nu zo'n 300.000 mu (ca. 20.000 hectare) bijvoet, het grootste areaal van China, vooral in Tongbai, Fangcheng en Sheqi. Van teelt tot verwerking: moxawol, moxarollen, pleisters, etherische olie, geurzakjes en kussens. Ruim 300.000 boeren verdienen eraan, en de producten gaan naar heel China en het buitenland.</span><span lang="en">Nanyang now grows about 300,000 mu (roughly 20,000 hectares) of mugwort, the most in China, mainly in Tongbai, Fangcheng and Sheqi. Products range from moxa wool and sticks to patches, essential oil, sachets and cushions, supporting more than 300,000 farmers and selling across China and abroad.</span></p>
+            <p><span lang="zh">在荷兰和欧洲，艾灸是针灸诊所的常用疗法，天然植物护理产品的需求也在增长。同乡会可以帮欧洲买家找到可靠的南阳生产商，安排产地考察。进入欧洲市场前，需要确认产品符合欧盟对化妆品、草药或医疗器械的相应规定。</span><span lang="nl">In Nederland en Europa is moxibustie een vaste behandeling in acupunctuurpraktijken, en de vraag naar natuurlijke verzorgingsproducten groeit. Wij helpen Europese inkopers betrouwbare producenten in Nanyang te vinden en bezoeken te regelen. Voordat producten op de Europese markt komen, moet worden nagegaan of ze voldoen aan de EU-regels voor cosmetica, kruiden of medische hulpmiddelen.</span><span lang="en">In the Netherlands and Europe, moxibustion is a standard treatment in acupuncture practices and demand for natural care products is growing. We help European buyers find reliable producers in Nanyang and arrange visits. Before entering the EU market, products must be checked against the relevant EU rules for cosmetics, herbal products or medical devices.</span></p>
+          </details>
+        </div>
+      </article>
+    </div>
+
+    <div class="bizcta">
+      <div>
+        <h3><span lang="zh">商务对接</span><span lang="nl">Zakelijk contact</span><span lang="en">Business matchmaking</span></h3>
+        <ul>
+          <li><span lang="zh">寻找河南的工厂、供应商和合作机构</span><span lang="nl">Fabrikanten, leveranciers en partners in Henan vinden</span><span lang="en">Find manufacturers, suppliers and partners in Henan</span></li>
+          <li><span lang="zh">安排实地考察，中荷英语言协助</span><span lang="nl">Bezoeken ter plaatse, met hulp in het Chinees, Nederlands en Engels</span><span lang="en">On-site visits, with Chinese, Dutch and English support</span></li>
+          <li><span lang="zh">河南企业来荷兰推介、参展和开拓欧洲市场</span><span lang="nl">Bedrijven uit Henan helpen bij presentaties en beurzen in Nederland</span><span lang="en">Help Henan companies present and exhibit in the Netherlands</span></li>
+        </ul>
+      </div>
+      <a class="btn" href="mailto:info@chinahenan.nl?subject=%E5%95%86%E5%8A%A1%E5%AF%B9%E6%8E%A5%20%2F%20Zakelijk%20contact">info@chinahenan.nl</a>
+    </div>
+    <p class="bizsrc"><span lang="zh">数据来自新华社、人民日报、南阳市政府等公开资料，截至 2026 年。</span><span lang="nl">Cijfers uit openbare bronnen (o.a. Xinhua, People's Daily, gemeente Nanyang), stand 2026.</span><span lang="en">Figures from public sources including Xinhua, People's Daily and Nanyang city government, as of 2026.</span></p>
   </div>
 </section>
 
