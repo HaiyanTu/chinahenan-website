@@ -148,7 +148,7 @@ header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
 .card .top{background:var(--navy);color:#fff;padding:22px 24px 18px;position:relative;min-height:118px}
 .card .city{font-size:13px;opacity:.75;letter-spacing:.04em;padding-right:110px}
 .card .top h4{margin:4px 0 0;font-family:"Noto Serif SC",serif;font-size:24px;font-weight:900;line-height:1.25}
-.card .top.ph{background-size:cover;background-position:50% 35%;min-height:180px;display:flex;flex-direction:column;justify-content:flex-end}
+.card .top.ph{background-size:cover;background-position:50% 45%;min-height:210px;text-shadow:0 1px 8px rgba(0,0,0,.55);display:flex;flex-direction:column;justify-content:flex-end}
 .badge{position:absolute;right:16px;top:16px;font-size:12px;border:1px solid rgb(255 255 255/.6);padding:2px 8px;white-space:nowrap}
 .card .body{padding:18px 24px 20px;display:flex;flex-direction:column;flex:1}
 .card .body p{margin:0 0 14px;font-size:15px;color:#4a505a}
@@ -573,7 +573,7 @@ const tcat={all:["全部","Alles","All"],heritage:["世界遗产","Werelderfgoed
 if(document.getElementById('dest')){
 let tcur="all";const tfEl=document.getElementById('tfil'),dEl2=document.getElementById('dest');
 const renderDest=()=>{tfEl.innerHTML=Object.entries(tcat).filter(([k])=>k==='all'||dest.some(d=>d.t===k)).map(([k,v])=>`<button type="button" data-t="${k}" aria-pressed="${k===tcur}"><span lang="zh">${v[0]}</span><span lang="nl">${v[1]}</span><span lang="en">${v[2]}</span></button>`).join('');
-dEl2.innerHTML=dest.filter(d=>tcur==='all'||d.t===tcur).map(d=>`<article class="card"><div class="top${d.img?' ph':''}" ${d.img?`style="background-image:linear-gradient(rgb(3 49 110/.55),rgb(2 36 82/.85)),url('${d.img}')"`:''}><span class="badge"><span lang="zh">${d.b}</span><span lang="nl">${d.bn}</span><span lang="en">${E(d.bn)}</span></span><div class="city"><span lang="zh">${d.cz}</span><span lang="nl">${d.cn}</span><span lang="en">${E(d.cn)}</span></div><h4><span lang="zh">${d.z}</span><span lang="nl">${d.n}</span><span lang="en">${E(d.n)}</span></h4></div><div class="body"><p><span lang="zh">${d.dz}</span><span lang="nl">${d.dn}</span><span lang="en">${E(d.dn)}</span></p><div class="links">${d.l.map(x=>{const t=x[0].split('|');return `<a href="${x[1]}" target="_blank" rel="noopener">${t.length>1?`<span lang="zh">${t[0]}</span><span lang="nl">${t[1]}</span><span lang="en">${t[2]}</span>`:t[0]} ↗</a>`}).join('')}</div></div></article>`).join('');};
+dEl2.innerHTML=dest.filter(d=>tcur==='all'||d.t===tcur).map(d=>`<article class="card"><div class="top${d.img?' ph':''}" ${d.img?`style="background-image:linear-gradient(rgba(0,0,0,0) 30%,rgba(0,0,0,.68)),url('${d.img}')"`:''}><span class="badge"><span lang="zh">${d.b}</span><span lang="nl">${d.bn}</span><span lang="en">${E(d.bn)}</span></span><div class="city"><span lang="zh">${d.cz}</span><span lang="nl">${d.cn}</span><span lang="en">${E(d.cn)}</span></div><h4><span lang="zh">${d.z}</span><span lang="nl">${d.n}</span><span lang="en">${E(d.n)}</span></h4></div><div class="body"><p><span lang="zh">${d.dz}</span><span lang="nl">${d.dn}</span><span lang="en">${E(d.dn)}</span></p><div class="links">${d.l.map(x=>{const t=x[0].split('|');return `<a href="${x[1]}" target="_blank" rel="noopener">${t.length>1?`<span lang="zh">${t[0]}</span><span lang="nl">${t[1]}</span><span lang="en">${t[2]}</span>`:t[0]} ↗</a>`}).join('')}</div></div></article>`).join('');};
 tfEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tcur=b.dataset.t;renderDest()});renderDest();
 }
 
